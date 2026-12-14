@@ -1,0 +1,15 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #f5f6f8; color: #222; }
+.header { display: flex; justify-content: space-between; padding: 14px 32px; background: #2e2b33; }
+.logo { color: #b8dad0; font-weight: bold; text-decoration: none; }
+main { padding: 8px 32px 24px; }
+.box { border: 2px dashed #888; padding: 10px; margin: 6px 0; background: #fff; }
+.products { list-style: none; padding: 0; display: flex; gap: 12px; }
+.product { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 10px 14px; }
+.product.active { outline: 3px solid #1a73e8; }
+.area { width: 320px; height: 70px; background: #e3f2fd; border: 1px solid #90caf9;
+        display: flex; align-items: center; justify-content: center; position: relative; }
+.tooltip { position: absolute; top: 74px; left: 0; background: #2e2b33; color: #fff;
+           padding: 6px 10px; border-radius: 4px; font-size: 13px; }
+.modal { position: fixed; left: 50%; top: 40%; transform: translate(-50%, -50%);
+         background: #fff; padding: 24px; box-shadow: 0 8px 30px rgba(0,0,0,.3); }
+.hidden { display: none; }
